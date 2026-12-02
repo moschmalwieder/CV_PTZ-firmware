@@ -1,0 +1,13 @@
+{
+  "commit": "85385453ed6d59600dfabc9602e5c13dad3c0812",
+  "embedded_version": "v0.9.17",
+  "esp_idf": "v5.3",
+  "image_file": "CV_PTZ_esp32c3_v0.9.17_ota.bin",
+  "image_size_bytes": 1024624,
+  "image_type": "application-only OTA binary (NOT merged flash)",
+  "ota_slot_bytes": 1900544,
+  "project": "cv_ptz_i2c_test",
+  "release_tag": "v0.9.17",
+  "sha256": "9edd47fe68356237e0bcec8219967fd7df3303082c09a17bb616cd3ac6bb3ab3",
+  "target": "esp32c3"
+}
